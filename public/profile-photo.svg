@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#14171d"/>
+  <rect x="40" y="40" width="720" height="920" fill="none" stroke="#00d4ff" stroke-opacity="0.25"/>
+  <text x="400" y="480" text-anchor="middle" fill="#00d4ff" fill-opacity="0.45" font-family="sans-serif" font-size="120" font-weight="600">BP</text>
+  <text x="400" y="560" text-anchor="middle" fill="#8a929e" font-family="monospace" font-size="18">REPLACE WITH HEADSHOT</text>
+  <text x="400" y="590" text-anchor="middle" fill="#5c6572" font-family="monospace" font-size="14">/public/profile-photo.jpg</text>
+</svg>
